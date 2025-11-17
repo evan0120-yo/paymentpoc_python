@@ -1,0 +1,10 @@
+from enum import StrEnum
+
+class BbpsOrderStatusEnum(StrEnum):
+    INIT = "INIT"
+    RECHARGING = "RECHARGING"
+    RECHARGE_FAILURE = "RECHARGE_FAILURE"
+    RECHARGED = "RECHARGED"
+    PAYING = "PAYING"
+    PAYMENT_FAILURE = "PAYMENT_FAILURE"
+    PAID = "PAID"

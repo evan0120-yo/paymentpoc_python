@@ -1,0 +1,13 @@
+from typing import Optional, Protocol, runtime_checkable
+
+from app.pay_core.models.bbps_order import BbpsOrder
+
+
+@runtime_checkable
+class OrderRepository(Protocol):
+    def save(self, order: BbpsOrder) -> BbpsOrder: ...
+    def update(self, order: BbpsOrder) -> BbpsOrder: ...
+    async def find_by_id(self, order_id: str) -> Optional[BbpsOrder]: ...
+    async def find_by_ref_id(self, ref_id: str) -> Optional[BbpsOrder]: ...
+
+__all__ = ["OrderRepository"]

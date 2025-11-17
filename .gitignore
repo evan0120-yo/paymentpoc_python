@@ -1,0 +1,14 @@
+# 檔案: .gitignore
+
+# 忽略虛擬環境
+.venv/
+
+# 忽略 Python 快取
+__pycache__/
+*.pyc
+
+# 忽略 VS Code 設定
+.vscode/
+
+# !! 忽略機密設定檔 !!
+.env
